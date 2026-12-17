@@ -1,11 +1,11 @@
 # I'm Shrey.
 
-INTERESTS
+### INTERESTS
 
-01 Artificial Intelligence & Cognition
-02 Quantum Computing
-03 Philosophy of Mind
-04 Theoretical Physics
+- **01** Artificial Intelligence & Cognition
+- **02** Quantum Computing
+- **03** Philosophy of Mind
+- **04** Theoretical Physics
 
 I'm exploring the nature of intelligence and what it means to think. I'm fascinated by the frontiers of quantum computing and the ever-growing possibilities of artificial intelligence, especially as it begins to approach the complexity of human cognition. 
 
